@@ -1,0 +1,29 @@
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Model checkpoints (optional)
+.model_checkpoints/
+
+# Streamlit cache
+.streamlit/
+
+# Do NOT ignore CSVs or model files — handled by Git LFS
+# *.csv
+# *.joblib
+# *.pkl
